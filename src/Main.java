@@ -39,7 +39,7 @@ public class Main {
         // test thread pool 10 
         long startThreadPoolTime = System.nanoTime();
         
-        ExecutorService executor = Executors.newFixedThreadPool(10);
+        ExecutorService executor = Executors.newFixedThreadPool(5);
         for(int i = 1; i <=10; i++){
             int requestNumber = i;
             executor.submit(() ->{
